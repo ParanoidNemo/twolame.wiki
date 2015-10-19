@@ -9,7 +9,7 @@ Right now Twolame contain this features below:
 - [FileSystem](https://github.com/ParanoidNemo/twolame/wiki/FileSystem)
 - Music
 - eMail
-- Updates
+- [Updates](https://github.com/ParanoidNemo/twolame/wiki/Updates)
 
 ## Help
 If you like this work and want to help in it further development feel free to write more code and make a pull request or open an issue to let me know what bug you will found.
