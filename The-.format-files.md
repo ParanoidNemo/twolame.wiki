@@ -1,0 +1,2 @@
+## Structure
+The .format files contains the infomations to correctly format the output of the twolame script. Every line that starts with # will be considered a comment and skipped by the script. Inside the examples directory you will find some examples file, one for every applet with in it the allowed entries. You have to format it in <html> in order to make it works. Follow the addictional information you will find into the examples files for more precise behavior.
