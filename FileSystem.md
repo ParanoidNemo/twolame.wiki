@@ -11,7 +11,7 @@ Copy or create a fs.format file into your BE::Shell Theme directory, under a sub
 ## Create the be.shell entry
 Add to the be.shell file the filesystem entry and add it to a Panel to visualize it.
 
-    [email]
-    FiFo=/home/nemo/.local/share/be.shell/fifo/twolame_mail
+    [fs]
+    FiFo=/home/nemo/.local/share/be.shell/fifo/twolame_fs
     Lines=1
     Type=Label
