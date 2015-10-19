@@ -6,7 +6,7 @@ Please check the specific wiki page to know how to use it correctly.
 ## Features
 Right now Twolame contain this features below:
 
-- FileSystem
+- [FileSystem](https://github.com/ParanoidNemo/twolame/wiki/FileSystem)
 - Music
 - eMail
 - Updates
