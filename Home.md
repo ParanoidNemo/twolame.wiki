@@ -1,4 +1,4 @@
-## Welcome to the Twolame wiki!
+## Introduction
 
 Twolame is a Python script created to add system monitoring applets to BE::Shell. You can control it with a simple rc file and a bounch of .format file to theme the single applets output.
 Please check the specific wiki page to know how to use it correctly.
