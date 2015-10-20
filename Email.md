@@ -20,7 +20,7 @@ Email applets uses two different .format files:
 You have to be carefull when edit the two files because if you repeat the same tag the table will be generate incorrectly.
 
 ## Create the be.shell entry
-Add to the be.shell file the update entry and add it to a Panel to visualize it.
+Add to the be.shell file the email entry and add it to a Panel to visualize it.
 
     [mail]
     FiFo=/home/nemo/.local/share/be.shell/fifo/twolame_mail
